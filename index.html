@@ -8,16 +8,17 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:16px 5
 .brand{font-size:26px;font-weight:900;color:#0b6b4f}.links a{margin-left:20px;font-weight:700}
 .hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:#eaf7f1}.heroText{padding:60px 8%}
 .heroText small{color:#0b6b4f;font-weight:900;letter-spacing:2px}h1{font-size:56px;line-height:1.05;margin:14px 0;color:#063d2c}
-.heroText p{font-size:19px;line-height:1.6}.btn{display:inline-block;background:#25d366;color:#fff;padding:15px 28px;border-radius:30px;font-weight:900;margin-top:24px}
-.hero img{width:100%;height:100%;min-height:480px;object-fit:cover}
+.heroText p{font-size:19px;line-height:1.6}.btn{display:inline-block;background:#25d366;color:#fff;padding:15px 28px;border-radius:30px;font-weight:900;margin-top:24px;border:0;cursor:pointer}
+.heroImgs{display:grid;grid-template-columns:1fr 1fr 1fr;height:100%;min-height:480px}
+.heroImgs img{width:100%;height:100%;object-fit:cover}
 section{padding:60px 5%;max-width:1200px;margin:auto}h2{font-size:36px;text-align:center;color:#063d2c;margin-bottom:12px}
 .sub{text-align:center;color:#555;margin-bottom:34px;font-size:17px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
-.card{border-radius:20px;overflow:hidden;box-shadow:0 6px 22px rgba(0,0,0,.1);background:#fff;display:block}
+.card{border-radius:20px;overflow:hidden;box-shadow:0 6px 22px rgba(0,0,0,.1);background:#fff;cursor:pointer}
 .card img{width:100%;height:210px;object-fit:cover}.card div{padding:24px}.card h3{font-size:24px;color:#0b6b4f;margin-bottom:10px}
 .card p{line-height:1.65}.tap{color:#0b6b4f;font-weight:900;margin-top:12px}
-.detail{background:#eaf7f1;border-radius:24px;padding:36px;margin-top:28px}.detail h3{font-size:30px;color:#063d2c;margin-bottom:14px}
-.detail p{line-height:1.7;margin-bottom:16px}.detail ul{margin-left:20px;line-height:2;font-size:17px}
+.detail{display:none;background:#eaf7f1;border-radius:24px;padding:36px;margin-top:28px}.detail h3{font-size:30px;color:#063d2c;margin-bottom:14px}
+.detail p{line-height:1.7;margin-bottom:16px}
 .pills span{display:inline-block;background:#fff;border:1px solid #0b6b4f;color:#0b6b4f;padding:10px 18px;border-radius:30px;margin:6px;font-weight:700}
 .serve{background:#063d2c;color:#fff;max-width:none;text-align:center}.serve h2{color:#fff}
 .serve .pills span{background:transparent;border-color:#fff;color:#fff}
@@ -25,18 +26,22 @@ section{padding:60px 5%;max-width:1200px;margin:auto}h2{font-size:36px;text-alig
 .cta{background:#eaf7f1;text-align:center;border-radius:24px;padding:45px 20px}
 footer{background:#04291e;color:#fff;padding:40px 5%;line-height:1.8}
 .wa{position:fixed;right:16px;bottom:16px;background:#25d366;color:#fff;font-weight:900;padding:15px 20px;border-radius:30px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}h1{font-size:42px}.links{display:none}.hero img{min-height:300px}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}h1{font-size:42px}.links{display:none}.heroImgs{min-height:280px}}
 </style></head><body>
 <div class="top">Jayanagar • JP Nagar • Bengaluru | Yoga • Diet • Pharmacy Delivery</div>
 <nav><div class="brand">SRI SWASTHCARE</div><div class="links"><a href="#services">Services</a><a href="#serve">Who We Serve</a><a href="#order">How To Order</a><a href="#contact">Contact</a></div></nav>
 <div class="hero"><div class="heroText"><small>WELCOME TO</small><h1>Sri Swasthcare</h1><p>Yoga, diet guidance and complete pharmacy delivery, trusted care for your home and your facility.</p><a class="btn" href="https://wa.me/918074626878">Chat on WhatsApp</a></div>
-<img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1000&q=80"></div>
+<div class="heroImgs">
+<img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=500&q=80">
+<img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=500&q=80">
+<img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=500&q=80">
+</div></div>
 
-<section id="services"><h2>Our Services</h2><p class="sub">Tap any service to see details</p>
+<section id="services"><h2>Our Services</h2><p class="sub">Tap any service, only that detail will open</p>
 <div class="grid">
-<a class="card" href="#yoga"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80"><div><h3>Yoga</h3><p>Personal and group sessions for all age groups.</p><p class="tap">Tap to see details →</p></div></a>
-<a class="card" href="#diet"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80"><div><h3>Diet & Nutrition</h3><p>Diet plans for health conditions and weight goals.</p><p class="tap">Tap to see details →</p></div></a>
-<a class="card" href="#pharmacy"><img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=800&q=80"><div><h3>Pharmacy Delivery</h3><p>All pharmacy essentials delivered where you need them.</p><p class="tap">Tap to see details →</p></div></a>
+<div class="card" onclick="showDetail('yoga')"><img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=800&q=80"><div><h3>Yoga</h3><p>Personal and group sessions for all age groups.</p><p class="tap">Tap to see details →</p></div></div>
+<div class="card" onclick="showDetail('diet')"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80"><div><h3>Diet & Nutrition</h3><p>Diet plans for health conditions and weight goals.</p><p class="tap">Tap to see details →</p></div></div>
+<div class="card" onclick="showDetail('pharmacy')"><img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=800&q=80"><div><h3>Pharmacy Delivery</h3><p>All pharmacy essentials delivered where you need them.</p><p class="tap">Tap to see details →</p></div></div>
 </div>
 
 <div class="detail" id="yoga"><h3>🧘 Yoga</h3>
@@ -67,4 +72,11 @@ footer{background:#04291e;color:#fff;padding:40px 5%;line-height:1.8}
 <section><div class="cta"><h2>Need Yoga, Diet or Pharmacy Delivery?</h2><p>Message Sri Swasthcare today.</p><a class="btn" href="https://wa.me/918074626878">WhatsApp Us</a></div></section>
 <footer id="contact"><b style="font-size:24px">SRI SWASTHCARE</b><br>Yoga • Diet • Pharmacy Delivery<br>Jayanagar • JP Nagar • Bengaluru<br>WhatsApp: 8074626878<br>© Sri Swasthcare. All rights reserved.</footer>
 <a class="wa" href="https://wa.me/918074626878">WhatsApp Us</a>
+<script>
+function showDetail(id){
+document.querySelectorAll('.detail').forEach(function(d){d.style.display='none'});
+var el=document.getElementById(id);el.style.display='block';
+el.scrollIntoView({behavior:'smooth'});
+}
+</script>
 </body></html>
