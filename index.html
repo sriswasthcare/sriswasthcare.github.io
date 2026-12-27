@@ -31,24 +31,39 @@ footer{background:#04291e;color:#fff;padding:40px 5%;line-height:1.8}
 <div class="top">Jayanagar • JP Nagar • Bengaluru | Yoga • Diet • Pharmacy Delivery</div>
 <nav><div class="brand">SRI SWASTHCARE</div><div class="links"><a href="#services">Services</a><a href="#serve">Who We Serve</a><a href="#order">How To Order</a><a href="#contact">Contact</a></div></nav>
 <div class="hero"><div class="heroText"><small>WELCOME TO</small><h1>Sri Swasthcare</h1><p>Yoga, diet guidance and complete pharmacy delivery, trusted care for your home and your facility.</p><a class="btn" href="https://wa.me/918074626878">Chat on WhatsApp</a></div>
-<img src="hero.jpg" alt="Sri Swasthcare Yoga Diet Pharmacy"></div>
-
+<img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1000&q=80" alt="Sri Swasthcare"></div>
 <section id="services"><h2>Our Services</h2><p class="sub">Tap any service, detail opens inside that card only</p>
 <div class="grid">
-
 <div class="card"><img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=800&q=80">
 <div class="cardBody"><h3>Yoga</h3><p>Personal and group sessions for all age groups.</p><p class="tap" onclick="toggleDetail('yoga',this)">Tap to see details ↓</p></div>
 <div class="detail" id="yoga"><p>Yoga connects body, breath and mind. Regular practice reduces stress, improves flexibility and strength, supports better sleep, and helps manage lifestyle health issues naturally.</p>
 <div class="pills"><span>Stress Relief</span><span>Arthritis Yoga</span><span>Fitness Yoga</span><span>Children Yoga</span><span>Elderly Yoga</span><span>Pranayama</span><span>Personal</span><span>Group</span></div>
 <a class="btn" href="https://wa.me/918074626878?text=I%20want%20Yoga%20details">Ask on WhatsApp</a></div></div>
-
 <div class="card"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80">
 <div class="cardBody"><h3>Diet & Nutrition</h3><p>Diet plans for health conditions and weight goals.</p><p class="tap" onclick="toggleDetail('diet',this)">Tap to see details ↓</p></div>
 <div class="detail" id="diet"><p>Right food is daily medicine. Practical Indian diets you can follow at home, protein supplements only where needed.</p>
 <div class="pills"><span>Diabetic</span><span>Cardiac</span><span>Renal</span><span>Weight Loss</span><span>Weight Gain</span><span>Balanced Diet</span><span>Protein Supplements</span></div>
 <a class="btn" href="https://wa.me/918074626878?text=I%20want%20Diet%20details">Ask on WhatsApp</a></div></div>
-
 <div class="card"><img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=800&q=80">
 <div class="cardBody"><h3>Pharmacy Delivery</h3><p>All pharmacy essentials delivered where you need them.</p><p class="tap" onclick="toggleDetail('pharmacy',this)">Tap to see details ↓</p></div>
 <div class="detail" id="pharmacy"><p>Send requirement on WhatsApp, we confirm and deliver. Regular and bulk supply available.</p>
-<div class="pills"><span>Medicines</span><span>Injections</span><span>Surgicals</span><span>Protein Supplements</span><span
+<div class="pills"><span>Medicines</span><span>Injections</span><span>Surgicals</span><span>Protein Supplements</span><span>Essentials</span></div>
+<p style="margin-top:12px">Prescription medicines only against valid doctor prescription.</p>
+<a class="btn" href="https://wa.me/918074626878?text=I%20want%20Pharmacy%20Delivery">Order on WhatsApp</a></div></div>
+</div></section>
+<section class="serve" id="serve"><h2>Who We Serve</h2><p class="sub" style="color:#d8efe5">Regular and bulk supply enquiries welcome</p>
+<div class="pills"><span>Homes</span><span>Apartments</span><span>Senior Care Homes</span><span>Care Facilities</span></div></section>
+<section id="order"><h2>How To Order</h2><p class="sub">Simple, on WhatsApp</p><div class="grid">
+<div class="step"><b>1</b><h3>Message Us</h3><p>Send requirement or prescription photo.</p></div>
+<div class="step"><b>2</b><h3>We Confirm</h3><p>Availability, price and delivery time.</p></div>
+<div class="step"><b>3</b><h3>We Deliver</h3><p>Essentials reach your doorstep.</p></div></div></section>
+<section><div class="cta"><h2>Need Yoga, Diet or Pharmacy Delivery?</h2><p>Message Sri Swasthcare today.</p><a class="btn" href="https://wa.me/918074626878">WhatsApp Us</a></div></section>
+<footer id="contact"><b style="font-size:24px">SRI SWASTHCARE</b><br>Yoga • Diet • Pharmacy Delivery<br>Jayanagar • JP Nagar • Bengaluru<br>WhatsApp: 8074626878<br>© Sri Swasthcare. All rights reserved.</footer>
+<a class="wa" href="https://wa.me/918074626878">WhatsApp Us</a>
+<script>
+function toggleDetail(id,btn){var el=document.getElementById(id);var open=el.style.display==='block';
+document.querySelectorAll('.detail').forEach(function(d){d.style.display='none'});
+document.querySelectorAll('.tap').forEach(function(t){t.textContent='Tap to see details ↓'});
+if(!open){el.style.display='block';btn.textContent='Tap to close ↑';}}
+</script>
+</body></html>
